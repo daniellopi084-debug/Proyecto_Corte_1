@@ -47,3 +47,7 @@ Funcionalidades:
 ---
 
 ## 📁 Estructura del proyecto 
+
+## 📊 Diagrama de Flujo
+
+![Diagrama de Flujo](design/Diagrama_flujo.png)
